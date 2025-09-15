@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href= "style.css"
+    </head>
+    <body>
+        <header>
+            <h1> Navigational Link </h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#Posts">Posts</a></li>
+                    <li><a href="#contact">Contact</a></i>
+                    </ul>
+                </nav>
+            </header>
+
+            <main>
+                <section>
+                    <article>
+                        <h2>Facts About dogs </h2>
+                        <p>
+                            Dogs have a sense of time. Its been proven that they know the difference between a houre and five. If conditioned to, they can predict future events, such as regular walk times. 
+                        </P>
+                    </article>
+                    <aside>
+                        <p> A study was conducted in dogs being away from their owners for varying hours and the studies show that dogs who were awat from their owners the longest showed the greatest amount of affection.
+                        </p>
+                    </asside>
+                </section>
+                <figure>
+                    <img src="blahblahbalah.jpeg"/>
+                    <figcaption> A cute dog.</figcaption>
+                </figure>
+                <audio controls>
+                    <source src="barking-large-and-small-dog-290711.mp3">
+                </audio>
+               </main>
+               <footer>
+               <p>Contact me at +67414206976
+                This webpage was made and designed by Parie. 
+               </p>
+               </footer>
+               </body>
+               </html>
